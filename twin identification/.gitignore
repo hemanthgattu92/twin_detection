@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local env / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Streamlit local files
+.streamlit/secrets.toml
+
+# Large/local model and dataset artifacts
+pretrained_models/
+trained_system_comprehensive/
+lfw_funneled/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
